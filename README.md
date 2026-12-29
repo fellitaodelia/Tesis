@@ -10,7 +10,7 @@
 
 Model Peramalan Harga Harian Gabah Kering Panen (GKP) di Tingkat Petani Menggunakan XGBoost dengan *Prediction Interval* Berbasis *Ensemble Batch Prediction Intervals* (EnbPI)
 
-# 🗂️ File dalam *Repository*
+# 🗂️ *File* dalam Repositori
 
 - `APE Model Harga Nominal EnbPI.csv`: Nilai APE hasil prediksi menggunakan EnbPI pada masing-masing provinsi untuk data harga nominal GKP di tingkat petani
 - `APE Model Harga Nominal XGBoost Data Latih.csv`: Nilai APE hasil prediksi menggunakan XGBoost pada masing-masing provinsi untuk data latih harga nominal GKP di tingkat petani
