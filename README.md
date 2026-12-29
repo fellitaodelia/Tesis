@@ -24,5 +24,5 @@ Model Peramalan Harga Harian Gabah Kering Panen (GKP) di Tingkat Petani Mengguna
 - `Hasil Peramalan Data Harga Nominal.csv`: Rincian hasil peramalan selama 90 hari ke depan berupa nilai *point prediction* serta batas bawah dan batas atas *prediction interval* pada masing-masing provinsi untuk data harga nominal GKP di tingkat petani
 - `Hasil Peramalan Data Harga Riil.csv`: Rincian hasil peramalan selama 90 hari ke depan berupa nilai *point prediction* serta batas bawah dan batas atas *prediction interval* pada masing-masing provinsi untuk data harga riil GKP di tingkat petani
 - `README.md`: Deskripsi *repository*
-- `Syntax Imputasi.ipynb`: *Notebook* yang memuat kode program untuk melakukan imputasi data harga harian GKP di tingkat petani
+- `Syntax Imputasi.ipynb`: *Notebook* yang memuat kode program untuk imputasi data harga harian GKP di tingkat petani
 - `Syntax Peramalan.ipynb`: *Notebook* yang memuat kode program untuk pemodelan dan peramalan data harga harian GKP di tingkat petani
